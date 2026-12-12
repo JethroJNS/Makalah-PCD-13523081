@@ -1,0 +1,16 @@
+TargetRank,Metode,MeanRank,CR,PSNR,SSIM,EPI
+2,A. SVD rank tetap,2.0,3.7852,32.2493,0.901,0.8812
+2,B. SVD adaptif,2.0,3.7852,34.3522,0.9178,0.929
+2,C. SVD adaptif + penajaman adaptif,2.0,3.7852,34.1924,0.9178,0.9295
+2,D. Rank tetap + unsharp seragam,2.0,3.7852,31.6914,0.8983,0.8799
+2,E. Rank tetap + penajaman adaptif,2.0,3.7852,32.141,0.9013,0.8821
+3,A. SVD rank tetap,3.0,2.5298,35.3702,0.9438,0.9434
+3,B. SVD adaptif,3.0005,2.5294,38.1044,0.9571,0.9737
+3,C. SVD adaptif + penajaman adaptif,3.0005,2.5294,37.7056,0.9568,0.9734
+3,D. Rank tetap + unsharp seragam,3.0,2.5298,34.2269,0.9393,0.9417
+3,E. Rank tetap + penajaman adaptif,3.0,2.5298,35.1584,0.9438,0.9438
+4,A. SVD rank tetap,4.0,1.8997,37.9985,0.9658,0.9719
+4,B. SVD adaptif,4.0005,1.8995,41.1951,0.9754,0.9886
+4,C. SVD adaptif + penajaman adaptif,4.0005,1.8995,40.4037,0.9749,0.988
+4,D. Rank tetap + unsharp seragam,4.0,1.8997,35.94,0.9598,0.9694
+4,E. Rank tetap + penajaman adaptif,4.0,1.8997,37.5584,0.9655,0.9718
